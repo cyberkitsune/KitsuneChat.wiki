@@ -26,7 +26,7 @@
 			default: false
 
 
-## Troubleshooting
+## <a id="issues"></a>Troubleshooting
 **If you seem to not have permissions to talk in any channel, try the following:**
 
 1. Check if the effected group/user has the `'*'` permission, if so, add `-kitsunechat.nodefault.*` to that group/user's permissions.
