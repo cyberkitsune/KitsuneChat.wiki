@@ -24,3 +24,21 @@
 		 kitsunechat.nodefault.party:
 			description: Denies use of using /kc to default to party chat.
 			default: false
+
+
+## Troubleshooting
+**If you seem to not have permissions to talk in any channel, try the following:**
+
+1. Check if the effected group/user has the `'*'` permission, if so, add `-kitsunechat.nodefault.*` to that group/user's permissions.
+
+2. If the above doesn't work, try adding the following permissions the the effected permission group:
+
+
+	-kitsunechat.nodefault.global
+
+	-kitsunechat.nodefault.world
+
+	-kitsunechat.nodefault.party
+
+
+3. If all else fails (or you do not have `'*'`), please pastebin the effected group's permission file and file a ticket, marking it as bug.
