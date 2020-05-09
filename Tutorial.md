@@ -17,7 +17,7 @@ Where ! is the prefix for global chat. See all the prefixes by running `/kc ?`
 ## Parties
 Using parties are simple. You can join one in three steps.
 
-1. Do `/kc p <partyname>` where \<partyname\> is the name of the party you'd like to join or create.
+1. Do `/kc p join <partyname>` where \<partyname\> is the name of the party you'd like to join or create.
 
 2. Do `/kc $` (or whatever your set party prefix is.)
 
