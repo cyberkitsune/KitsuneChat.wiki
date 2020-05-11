@@ -20,16 +20,16 @@ To be able to reload the plugin, use `kitsunechat.command.reload`
 ## <a id="issues"></a>Troubleshooting
 **If you seem to not have permissions to talk in any channel, try the following:**
 
-1. Check if the effected group/user has the `'*'` permission, if so, add `-kitsunechat.nodefault.*` to that group/user's permissions.
+1. Check if the effected group/user has the `'*'` permission, if so, add `-kitsunechat.no.*` to that group/user's permissions.
 
 2. If the above doesn't work, try adding the following permissions the the effected permission group:
 
 
-	-kitsunechat.nodefault.global
+	-kitsunechat.no.global
 
-	-kitsunechat.nodefault.world
+	-kitsunechat.no.world
 
-	-kitsunechat.nodefault.party
+	-kitsunechat.no.party
 
 
-3. If all else fails (or you do not have `'*'`), please pastebin the effected group's permission file and file a ticket, marking it as bug.
+3. If all else fails (or you do not have `'*'`), please pastebin the effected group's permission file and report a bug to the GitHub issues.
