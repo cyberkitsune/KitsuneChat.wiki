@@ -1,30 +1,21 @@
-(Todo: proper permissions wikipage.)
+# Permissions
+## Non-staff Channels
+All non-staff channels are enabled by default.
 
+If you'd like to *disallow* a user from using a specific channel, use `kitsunechat.no.<name>` where `<name>` is the channel name.
 
-	permissions:
-		 kitsunechat.adminchat:
-			description: Allows use of adminchat
-			default: op
-		 kitsunechat.staffchat:
-			description: Allows the use of staff chat.
-			default: op
-		 kitsunechat.nodefault.*:
-			description: Deny ALL the chat!
-			default: false
-			children:
-			   kitsunechat.nodefault.global: true
-			   kitsunechat.nodefault.world: true
-			   kitsunechat.nodefault.party: true
-		 kitsunechat.nodefault.global:
-			description: Denies use of using /kc to default to global chat.
-			default: false
-		 kitsunechat.nodefault.world:
-			description: Denies use of using /kc to default to world chat.
-			default: false
-		 kitsunechat.nodefault.party:
-			description: Denies use of using /kc to default to party chat.
-			default: false
+For example, if I wanted to disallow global, I'd use `kitsunechat.no.global`
 
+## Staff Channels
+Both the `staff` and `admin` channels have their own special nodes. `kitsunechat.staffchat` and `kitsunechat.adminchat`
+
+## Parties
+Partychat has the special node `kitsunechat.partychat`
+
+## Admin Commands
+To ignore the distance setting on `local` chat (eg, admins making sure everything is ok) use the `kitsunechat.ignoreradius` node.
+
+To be able to reload the plugin, use `kitsunechat.command.reload`
 
 ## <a id="issues"></a>Troubleshooting
 **If you seem to not have permissions to talk in any channel, try the following:**
