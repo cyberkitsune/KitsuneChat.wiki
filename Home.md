@@ -1,3 +1,3 @@
 Welcome to the KitsuneChat wiki!
 
-[[Tutorial]] | [[Commands]] | [[Permissions]]
+[[Tutorial]] | [[Commands]] | [[Permissions]] | [[Format Tags]]
